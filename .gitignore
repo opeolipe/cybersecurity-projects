@@ -1,0 +1,14 @@
+# Raw datasets (never commit)
+**/data/*.csv
+*.db
+*.sqlite
+
+# Python
+.venv/
+__pycache__/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
