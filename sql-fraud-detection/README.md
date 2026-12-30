@@ -1,25 +1,39 @@
 # Title
 
-<!-- one-line description -->
+<!-- One line: what it does -->
 
 ## Problem
 
-## Data/inputs
+<!-- Why it matters -->
+
+## Data / inputs
+
+<!-- Source; honest if synthetic or public -->
 
 ## What it does
 
+<!-- The features or detections -->
+
 ## Approach
+
+<!-- How it works -->
 
 ## Results
 
-<!-- real numbers only -->
+<!-- Real, measured numbers only -->
 
 ## Limitations
 
+<!-- Honest: what it can't do or wasn't tested on -->
+
 ## What I built
+
+<!-- My specific contribution -->
 
 ## Tech stack
 
-## How to run
+## How to run / reproduce
 
 ## Links
+
+<!-- Code, screenshots, demo -->
